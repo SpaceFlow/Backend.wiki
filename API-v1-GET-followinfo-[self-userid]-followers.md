@@ -1,4 +1,4 @@
-GET /v1/followinfo/:userid/followings
+GET /v1/followinfo/:userid/followers
 
 Returns an array of the users who follow :userid
 
