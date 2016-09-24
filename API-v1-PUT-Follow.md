@@ -21,13 +21,13 @@ PUT https://api.spaceflow.io/v1/follow/133742069
 
 Returns:
 
-{
-    "unfollow": false,
-    "starter_user": user object of yourself,
-    "using_app": {
-    "id": 1337, 
-    "app_name": "nicememeapp",
-    "target_user": user object of the user you followed,
-    "timestamp": numeric unix timestamp,
-    "error": null
-}
+    {
+        "unfollow": false,
+        "starter_user": user object of yourself,
+        "using_app": {
+        "id": 1337, 
+        "app_name": "nicememeapp",
+        "target_user": user object of the user you followed,
+        "timestamp": numeric unix timestamp,
+        "error": null
+    }
