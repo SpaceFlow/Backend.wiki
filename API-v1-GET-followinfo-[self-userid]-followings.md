@@ -34,4 +34,4 @@ Returns:
 If the user isn't following anyone, the follows Array will just be empty
 
 ### Note: instead of supplying a numeric user id, you can also supply the word "self" in order to query the information of the user the oauth token is associated with:
-GET /v1/followinfo/self/followers
+GET /v1/followinfo/self/followings
