@@ -10,14 +10,14 @@ GET https://api.spaceflow.io/v1/user/1
 
 Response:
 
-  {  
-    "error":null,
-    "results":{  
-    "id":1,
-      "username":"kirschn",
-      "screen_name":"Kirschn",
-      "profile_image_url":"https://i.kinja-img.com/gawker-media/image/upload/s--pEKSmwzm--/c_scale,fl_progressive,q_80,w_800/1414228815325188681.jpg",
-      "bio":"i mog sterbn",
-      "suspended":0
+    {  
+      "error":null,
+      "results":{  
+      "id":1,
+        "username":"kirschn",
+        "screen_name":"Kirschn",
+        "profile_image_url":"https://i.kinja-img.com/gawker-media/image/upload/s--pEKSmwzm--/c_scale,fl_progressive,q_80,w_800/1414228815325188681.jpg",
+        "bio":"i mog sterbn",
+        "suspended":0
+      }
     }
-  }
