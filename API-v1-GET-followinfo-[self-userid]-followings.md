@@ -26,7 +26,7 @@ AUTHORISATION_HEADER_NOT_PRESENT | 400 | should be self-explanatory
 
 Example:
 
-GET https://api.spaceflow.io/v1/followinfo/133742069/followings
+GET https://api.spaceflow.io/v1/followinfo/133742069/followings?limit=10&offset=10&orderby=newest
 
 Returns:
 
