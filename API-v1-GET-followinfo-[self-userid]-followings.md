@@ -6,6 +6,15 @@ Required scope: [None]
 
 Authorisation needed: yup
 
+Parameters:
+
+Type | name | description | required
+--- | --- | --- | ---
+URL Parameter | limit | Amount of the returned users. Max: 100 | No (25)
+URL Parameter | offset | Offset of the returned users. | Nope, but you should implement this
+URL Parameter | orderby | "newest" or "oldest" | Nope (newest)
+
+
 Potential Errors:
 
 Error Code | HTTP Status Code | Description
