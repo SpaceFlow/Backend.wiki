@@ -21,3 +21,7 @@ Response:
         "suspended":0
       }
     }
+
+Errors:
+
+too damn lazy to write them down in a fancy pantsy table, its just USER_ID_NOT_FOUND (will also be returned if no id is supplied)
